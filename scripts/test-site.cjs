@@ -112,7 +112,8 @@ async function main() {
       await phone.keyboard.press('Tab');
       assert.equal(await phone.evaluate(() => document.activeElement.className), 'skip-link');
       const menu = phone.getByTestId('menu');
-      await menu.focus();
+      for (let tab = 0; tab < 5; tab++) await phone.keyboard.press('Tab');
+      assert.ok(await menu.evaluate(element => element === document.activeElement));
       await phone.keyboard.press('Enter');
       await phone.keyboard.press('Tab');
       assert.equal(await phone.evaluate(() => document.activeElement.getAttribute('href')), '#projects');
