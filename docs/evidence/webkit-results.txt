@@ -1,0 +1,13 @@
+Browser engine: Playwright WebKit 27.2
+Environment: local preview
+Date: 2026-12-06 (UTC+5)
+
+en 375 PASS
+kk 375 PASS
+ru 375 PASS
+en 1440 PASS
+kk 1440 PASS
+ru 1440 PASS
+WebKit 27.2 PASS
+
+For every viewport and locale, the test checked html lang, no page overflow, and all eight section markers. The smoke check also switched from Russian back to English at both viewport widths.

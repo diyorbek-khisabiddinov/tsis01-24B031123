@@ -1,0 +1,21 @@
+Browser: Google Chrome 158.0.8127.108
+Environment: http://127.0.0.1:8421/
+Date (UTC+5): 2026-12-06
+
+T-01 PASS All three locale entry points contain the introduction, three roles and SITE education.
+T-02 PASS All three descriptions and four project/store destinations are present.
+T-03 PASS All nine origin/target combinations loaded correct localized content and metadata.
+T-04 PASS Each locale’s menu closed at #projects and the document stayed 375 px wide.
+T-05 PASS Both public card URLs match the brief.
+T-06 PASS The privacy text expanded and collapsed in all three locales.
+T-07 FAIL Expected values to be strictly equal: + actual - expected  + 'top' - 'work-title' 
+T-08 PASS Without JavaScript, the Kazakh Projects link still works on mobile.
+T-09 PASS All eight unique section markers and local anchor destinations work in all locales.
+T-10 FAIL Expected values to be strictly deep-equal: + actual - expected  + [ +   'en: label-content-name-mismatch', +   'kk: label-content-name-mismatch', +   'ru: label-content-name-mismatch', +   'mobile: label-content-name-mismatch' + ] - [] 
+T-11 PASS Images, fonts and site files loaded in three locales with UTF-8 and no runtime errors.
+T-12 PASS The locale switch preserved #about and the top link set #top.
+T-13 PASS No forms, third-party scripts, browser storage or HTTP outbound links.
+T-14 FAIL en overflow at 320 px  321 !== 320 
+T-15 PASS 86,320 bytes including all three font subsets.
+T-16 PASS The build regenerated three byte-for-byte identical HTML documents.
+T-17 PASS 200 https://www.khissab.com/ | 200 https://dilfuzahome.store/ | 200 https://apps.apple.com/kz/app/bekstyle/id6780154513 | 200 https://play.google.com/store/apps/details?id=com.barbershop.bekstyle | 200 https://diyorbek.khissab.com/ | 200 https://www.khissab.com/card

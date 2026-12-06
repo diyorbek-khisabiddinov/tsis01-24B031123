@@ -32,3 +32,14 @@ node scripts/build-site.mjs
 - `LICENSES.md` lists the sources and license terms of the artwork and font.
 
 Deployment status and outstanding release steps are in [docs/06_deployment.md](docs/06_deployment.md).
+
+## Repeat local browser checks
+
+With the local server running and Google Chrome installed:
+
+```sh
+npm install --no-save --no-package-lock playwright-core @axe-core/playwright
+node scripts/test-site.cjs
+```
+
+Set `SITE_URL` to an uploaded site's HTTPS address to repeat browser checks after deployment. `SAVE_EVIDENCE=1` refreshes the local report and CSV when deliberately recording a new run.

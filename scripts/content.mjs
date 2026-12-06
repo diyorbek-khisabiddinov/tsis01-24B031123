@@ -2,7 +2,7 @@ export const content = {
   en: {
     title: 'Diyorbek Khissabiddinov | Founder & software student',
     description: 'Diyorbek Khissabiddinov is the founder of Khissab and Invento, president of KBTU Startup, and a software student at KBTU.',
-    skip: 'Skip to content', home: 'Diyorbek, back to top', mainNav: 'Main navigation', languageNav: 'Language', menu: 'Toggle navigation',
+    skip: 'Skip to content', home: 'Back to top', mainNav: 'Main navigation', languageNav: 'Language', menu: 'Toggle navigation',
     navWork: 'Projects', navAbout: 'About', navContact: 'Contact',
     heroLabel: 'Founder & software student',
     heroDescription: 'I build web and mobile products and lead startup initiatives at KBTU. I’m especially interested in how AI can make everyday software more useful.',
@@ -31,7 +31,7 @@ export const content = {
   kk: {
     title: 'Diyorbek Khissabiddinov | Стартап негізін қалаушы және студент',
     description: 'Диёробек Хисабиддинов — Khissab пен Invento негізін қалаушы, KBTU Startup президенті және ҚБТУ студенті.',
-    skip: 'Мазмұнға өту', home: 'Диёробек, бет басына', mainNav: 'Негізгі мәзір', languageNav: 'Тіл', menu: 'Мәзірді ашу немесе жабу',
+    skip: 'Мазмұнға өту', home: 'Бет басына', mainNav: 'Негізгі мәзір', languageNav: 'Тіл', menu: 'Мәзірді ашу немесе жабу',
     navWork: 'Жобалар', navAbout: 'Мен туралы', navContact: 'Байланыс',
     heroLabel: 'Стартап негізін қалаушы және студент',
     heroDescription: 'Веб және мобильді өнімдер әзірлеймін, ҚБТУ-дағы стартап бастамаларына жетекшілік етемін. Жасанды интеллект күнделікті бағдарламаларды қалай пайдалырақ ете алатыны мені ерекше қызықтырады.',
@@ -60,7 +60,7 @@ export const content = {
   ru: {
     title: 'Diyorbek Khissabiddinov | Основатель стартапов и студент',
     description: 'Диёрбек Хисабиддинов — основатель Khissab и Invento, президент KBTU Startup и студент КБТУ.',
-    skip: 'К содержанию', home: 'Диёрбек, в начало страницы', mainNav: 'Основная навигация', languageNav: 'Язык', menu: 'Открыть или закрыть меню',
+    skip: 'К содержанию', home: 'В начало страницы', mainNav: 'Основная навигация', languageNav: 'Язык', menu: 'Открыть или закрыть меню',
     navWork: 'Проекты', navAbout: 'Обо мне', navContact: 'Контакты',
     heroLabel: 'Основатель стартапов и студент',
     heroDescription: 'Я создаю веб- и мобильные продукты и руковожу стартап-инициативами в КБТУ. Мне особенно интересно, как ИИ может сделать повседневные программы полезнее.',

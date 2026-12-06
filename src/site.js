@@ -11,10 +11,12 @@ menu.addEventListener('click', () => {
 });
 
 nav.addEventListener('click', (event) => {
-  if (event.target.closest('a') && menu.getAttribute('aria-expanded') === 'true') {
-    const hash = event.target.closest('a').hash;
+  const link = event.target.closest('a');
+  if (link && menu.getAttribute('aria-expanded') === 'true') {
+    event.preventDefault();
     closeMenu();
-    document.getElementById(hash.slice(1))?.querySelector('h2')?.focus({ preventScroll: true });
+    window.location.hash = link.hash;
+    document.getElementById(link.hash.slice(1))?.querySelector('h2')?.focus({ preventScroll: true });
   }
 });
 
