@@ -4,7 +4,9 @@ A three-language portfolio for KBTU Software Engineering TSIS #01. It introduces
 
 **Group:** Tue, 13 - 16  
 **AI platform:** OpenAI Codex, with ImageGen for the hero artwork  
-**Release target:** `v1.0` on a public GitHub repository and an InfinityFree HTTPS subdomain.
+**Source:** [Public GitHub repository](https://github.com/diyorbek-khisabiddinov/tsis01-24B031123)
+
+**Release target:** `v1.0` after verifying the site on an InfinityFree HTTPS subdomain.
 
 ## Run locally
 

@@ -1,17 +1,21 @@
 {
-  "student_id": "",
+  "student_id": "24B031123",
   "full_name": "Khissabiddinov Diyorbek",
   "group": "Tue, 13 - 16",
   "site_url": "",
-  "repo_url": "",
+  "repo_url": "https://github.com/diyorbek-khisabiddinov/tsis01-24B031123",
   "release_tag": "v1.0",
   "vibe_platform": "OpenAI Codex",
   "vibe_project_url": "",
-  "languages": ["kk", "ru", "en"],
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
   "has_auth": false,
   "known_limitations": [
     "Public hosting and hosted checks pending.",
-    "Student ID, public repository and shareable Codex project link pending.",
+    "Shareable Codex project link pending.",
     "Teacher checkpoints and independent user testing awaiting records."
   ]
 }
