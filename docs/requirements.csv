@@ -1,1 +1,32 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Show the owner’s introduction and public roles.,high,1
+FR-02,FR,,Show three projects with a description and verified public links.,high,1
+FR-03,FR,,"Show education, learning, activities and future plans.",high,1
+FR-04,FR,,"Provide equivalent Kazakh, Russian and English pages and a language selector.",high,1
+FR-05,FR,,Navigate to main sections from the header.,high,1
+FR-06,FR,,Link two approved public digital cards.,high,2
+FR-07,FR,,Disclose site privacy practices in each locale.,medium,2
+FR-08,FR,,Offer a return-to-top link and retain locale in section navigation.,medium,2
+NFR-01,NFR,,Render at 375 px without horizontal scrolling and support larger screens.,high,2
+NFR-02,NFR,,"Support native keyboard navigation, visible focus, accessible names and image alternatives.",high,2
+NFR-03,NFR,,"Avoid private data in the pages, forms, trackers and local persistence.",high,2
+NFR-04,NFR,,Use HTTPS on the public host and for outbound links. Restrict site resources to its own origin.,high,2
+NFR-05,NFR,,Keep initial site files under 350 KB per locale when uncompressed over the network.,medium,2
+NFR-06,NFR,,Generate locales deterministically from one shared template and a checked dictionary.,medium,2
+NFR-07,NFR,,Keep primary content and navigation available when JavaScript is unavailable.,high,2
+US-01,US,FR-01,As a recruiter I want to identify the student and his university background.,high,1
+US-02,US,FR-02,As a collaborator I want to find examples and see where I can inspect them.,high,1
+US-03,US,FR-04,As a visitor I want to switch to a language I understand.,high,1
+US-04,US,FR-05,As a mobile user I want an easy way to reach the section I am looking for.,high,1
+US-05,US,FR-06,As a viewer I want an approved way to get in touch.,high,2
+US-06,US,FR-07,As a privacy-conscious visitor I want to see what the portfolio collects.,medium,2
+US-07,US,NFR-02,As a keyboard user I want to browse without reaching for a mouse.,high,2
+US-08,US,NFR-07,As a visitor without JavaScript I want the content to remain available.,high,2
+AC-01,AC,US-01,"Given any locale, When I open it directly, Then the intro, roles and education are present.",high,1
+AC-02,AC,US-02,"Given Projects, When I read the three entries, Then each has a description and the intended public destinations.",high,1
+AC-03,AC,US-03,"Given any locale, When I select a different language, Then content, html lang and page metadata match my selection.",high,1
+AC-04,AC,US-04,"Given a 375 px viewport, When I use the section menu, Then the menu closes at the correct section without overflow.",high,1
+AC-05,AC,US-05,"Given Contact, When I inspect its two links, Then both point to the intended HTTPS cards.",high,2
+AC-06,AC,US-06,"Given the footer, When I open Privacy, Then a localized description of site collection is readable.",medium,2
+AC-07,AC,US-07,"Given a mobile viewport, When I tab and expand or dismiss navigation, Then focus stays visible and remains on a usable control.",high,2
+AC-08,AC,US-08,"Given JavaScript disabled, When I navigate to another locale and section, Then I can still read the site.",high,2

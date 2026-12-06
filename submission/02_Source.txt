@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: Pending public GitHub repository with course-required name
+Vibe platform project: OpenAI Codex (project URL pending)
+Source: src/ (deployable files) and scripts/ (shared source)

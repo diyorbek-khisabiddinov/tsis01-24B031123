@@ -1,0 +1,16 @@
+flowchart TD
+  E["English / index.html"] <--> K["Қазақша / kk.html"]
+  K <--> R["Русский / ru.html"]
+  R <--> E
+  E --> S["Shared page structure"]
+  K --> S
+  R --> S
+  S --> I["Intro and roles"]
+  S --> P["Projects"]
+  S --> A["About"]
+  A --> ED["Education"]
+  A --> SU["Learning portfolio"]
+  A --> AC["Activities"]
+  A --> PL["Plans"]
+  S --> C["Contact"]
+  S --> PR["Privacy"]

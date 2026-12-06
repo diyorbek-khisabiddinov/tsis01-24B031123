@@ -1,0 +1,21 @@
+flowchart TD
+  H["Wordmark                     Projects   About   Contact                     KK   RU   EN"]
+  subgraph Hero[" "]
+    direction LR
+    A["Introduction<br/>Name and description<br/>Projects / Contact"]
+    B["Hero illustration"]
+    A ~~~ B
+  end
+  U["CEO and founder of Khissab | Founder of Invento | President of KBTU Startup"]
+  subgraph Work["Selected work"]
+    direction LR
+    P1["Khissab"] ~~~ P2["Dilfuza Home"] ~~~ P3["BekStyle"]
+  end
+  AB["About<br/>Education | Activities<br/>Learning | Plans"]
+  C["Contact introduction | Public digital cards"]
+  F["Copyright | Privacy | Back to top"]
+  H --> A
+  B --> U
+  U --> P1
+  P3 --> AB
+  AB --> C --> F

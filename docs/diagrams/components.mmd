@@ -1,0 +1,33 @@
+classDiagram
+  class LocaleDictionary {
+    kk
+    ru
+    en
+  }
+  class PageTemplate {
+    structure
+    localeMarkers
+  }
+  class SiteBuilder {
+    escapeText()
+    renderLocale()
+  }
+  class StaticPages {
+    indexHtml
+    kkHtml
+    ruHtml
+  }
+  class BrowserEnhancements {
+    mobileDisclosure()
+    syncLocaleFragments()
+  }
+  class SiteAssets {
+    stylesheet
+    illustration
+    fonts
+  }
+  SiteBuilder ..> LocaleDictionary : reads
+  SiteBuilder ..> PageTemplate : reads
+  SiteBuilder --> StaticPages : generates
+  StaticPages --> BrowserEnhancements : loads
+  StaticPages --> SiteAssets : loads

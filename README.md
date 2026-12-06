@@ -1,17 +1,34 @@
-# TSIS #01 personal website
+# Diyorbek Khissabiddinov · Portfolio
 
-## Student
+A three-language portfolio for KBTU Software Engineering TSIS #01. It introduces my work on Khissab, Dilfuza Home and BekStyle, my studies, startup roles, interests and ways to connect.
 
-## Links
+**Group:** Tue, 13 - 16  
+**AI platform:** OpenAI Codex, with ImageGen for the hero artwork  
+**Release target:** `v1.0` on a public GitHub repository and an InfinityFree HTTPS subdomain.
 
-## Scope
+## Run locally
 
-## How to run
+Serve the deployable folder from the repository root:
+
+```sh
+python3 -m http.server 8421 --bind 127.0.0.1 --directory src
+```
+
+Open the local server on port 8421. The English, Kazakh and Russian pages can also be opened directly from `src/`. The website requires no package installation.
+
+After editing `scripts/content.mjs` or `scripts/site-template.html`, regenerate all three pages:
+
+```sh
+node scripts/build-site.mjs
+```
 
 ## Repository map
 
+- `src/` contains the exact static files to upload to the hosting account's `htdocs`.
+- `scripts/` contains the shared source template, translations and deterministic build command.
+- `docs/` contains the engineering sources, requirements and test CSVs, editable diagrams and evidence.
+- `ai/` contains dated exchanges and evaluations.
+- `submission/` contains the five hand-in files.
+- `LICENSES.md` lists the sources and license terms of the artwork and font.
 
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
-
-> In submission.json, `group` must be exactly one of: `Tue, 13 - 16`, `Tue, 16 - 19`, `Thu, 14 - 17`.
+Deployment status and outstanding release steps are in [docs/06_deployment.md](docs/06_deployment.md).

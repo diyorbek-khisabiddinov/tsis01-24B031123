@@ -1,0 +1,14 @@
+sequenceDiagram
+  actor Visitor
+  participant Browser
+  participant Page as Portfolio document
+  participant Host as Static host
+  Visitor->>Browser: Open a locale or a section URL
+  Browser->>Host: GET locale HTML
+  Host-->>Browser: Return static HTML and linked assets
+  Browser->>Page: Render content and initialize optional enhancement
+  Visitor->>Page: Activate a language link
+  Page-->>Browser: Follow locale href with current fragment when enhanced
+  Browser->>Host: GET selected locale
+  Host-->>Browser: Return selected locale HTML
+  Browser-->>Visitor: Render localized content and matching html lang
